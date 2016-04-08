@@ -2,7 +2,9 @@ Welcome to the refactored-octo-robot wiki!
 
 > In this session the goal is to merge the idea of a heroku pipeline and the students works into a profile on the web. We'll take the activity picker app and deploy it as a webpage in the main app for heroku.
 
-The first step is to create a new repository.
-Copy over all the files from the template heroku hello_world app.
-Deploy the app to heroku and make sure it stands up.
+1. The first step is to create a new repository.
+2. Copy over all the files from the template heroku hello_world app.
+3. Deploy the app to heroku and make sure it stands up.
 
+Links
+http://flask.pocoo.org/docs/0.10/tutorial/templates/
