@@ -11,7 +11,7 @@ Welcome to the refactored-octo-robot wiki!
 3. You can delete a directory in git by removing all the files in it.
 
 1. From the 6th step copy the layout and show entries html: http://flask.pocoo.org/docs/0.10/tutorial/templates/
-
+2. At this point you wont need the `keep` file anymore.
 
 Links
 http://flask.pocoo.org/docs/0.10/tutorial/templates/
