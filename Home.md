@@ -10,6 +10,7 @@ Welcome to the refactored-octo-robot wiki!
 2. You can create directories in git by simply adding the dir/ as part of a file name.
 3. You can delete a directory in git by removing all the files in it.
 
+1. From the 6th step copy the layout and show entries html: http://flask.pocoo.org/docs/0.10/tutorial/templates/
 
 
 Links
